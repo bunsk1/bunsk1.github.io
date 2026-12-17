@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>bunsk1</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://bunsk1.github.io/images/favicon.ico</icon>
+  <id>https://bunsk1.github.io/</id>
+  <link href="https://bunsk1.github.io/" rel="alternate"/>
+  <link href="https://bunsk1.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, bunsk1</rights>
+  <subtitle>我的第一个博客</subtitle>
+  <title>我的第一个博客</title>
+  <updated>2026-12-17T14:13:06.922Z</updated>
+  <entry>
+    <author>
+      <name>bunsk1</name>
+    </author>
+    <content>
+      <![CDATA[<p>Hello,World</p>]]>
+    </content>
+    <id>https://bunsk1.github.io/2026/12/17/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8D%9A%E5%AE%A2/</id>
+    <link href="https://bunsk1.github.io/2026/12/17/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8D%9A%E5%AE%A2/"/>
+    <published>2026-12-17T14:12:52.000Z</published>
+    <summary>
+      <![CDATA[<p>Hello,World</p>]]>
+    </summary>
+    <title>我的第一个博客</title>
+    <updated>2026-12-17T14:13:06.922Z</updated>
+  </entry>
+</feed>
